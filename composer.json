@@ -1,0 +1,43 @@
+{
+    "name": "jeishanul/laravel-repository-generator",
+    "description": "A Laravel package to generate Repository pattern classes and auto-bind them.",
+    "type": "laravel-package",
+    "version": "1.0.0",
+    "keywords": [
+        "laravel",
+        "repository",
+        "artisan",
+        "generator"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jeishanul Haque Shishir",
+            "email": "shishirjeishanul@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.1|^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jeishanul\\RepositoryGenerator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Jeishanul\\RepositoryGenerator\\RepositoryGeneratorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}

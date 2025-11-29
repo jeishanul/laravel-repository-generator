@@ -1,0 +1,31 @@
+<?php
+
+namespace {{ namespace }};
+
+interface {{ name }}Interface
+{
+    /**
+     * Get all {{ lowercase(name) }}s.
+     */
+    public function all();
+
+    /**
+     * Find a {{ lowercase(name) }} by ID.
+     */
+    public function find($id);
+
+    /**
+     * Create a new {{ lowercase(name) }}.
+     */
+    public function create(array $data);
+
+    /**
+     * Update a {{ lowercase(name) }}.
+     */
+    public function update($id, array $data);
+
+    /**
+     * Delete a {{ lowercase(name) }}.
+     */
+    public function delete($id);
+}
